@@ -94,9 +94,3 @@ npx serve .                       # Node.js yüklüyse
 VS Code kullanıyorsanız **Live Server** eklentisiyle `index.html`'i açmanız da yeterlidir.
 
 > Font Awesome, Google Fonts, jQuery Validate, Slick ve Typed.js CDN üzerinden yüklendiği için ve profil bilgileri harici API'den geldiği için internet bağlantısı gereklidir.
-
-## Bilinen Eksikler
-
-- Stil dosyalarında `@media` sorgusu bulunmuyor; sayfalar viewport ayarı ve esnek yerleşimle uyum sağlıyor, ancak küçük ekranlarda ayrıca test edilmeli.
-- `ResponsiveWebDesignProject/images/people-planting-tree-countryside.jpg` yaklaşık 12 MB; sıkıştırılması sayfa yükleme süresini belirgin şekilde kısaltır.
-- Etkinlik ve görev içerikleri örnek (kurgusal) verilerdir.
